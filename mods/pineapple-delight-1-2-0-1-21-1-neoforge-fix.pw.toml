@@ -1,0 +1,12 @@
+name = "Pineapple Delight"
+filename = "pineapple_delight-1.2.0-1.21.1-neoforge-fix.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "4edd133bbfb6ce79c83000bb7007c36537d5fe92"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+project-id = 687974
+file-id = 9664772

@@ -1,0 +1,14 @@
+name = "Create A Skibidi"
+author = ""
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "824f4b43a0ab08049021dfd392cc360aac832d2be02a1d50dec490126eb4b9f7"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.266"
+unsup = "1.2.5"

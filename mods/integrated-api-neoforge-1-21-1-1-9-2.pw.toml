@@ -1,0 +1,12 @@
+name = "Integrated API"
+filename = "integrated_api-neoforge-1.21.1-1.9.2.jar"
+side = "client"
+
+[download]
+hash-format = "sha1"
+hash = "deb0bbaabc520dece9047f5527d1d6d85082bfae"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+project-id = 817709
+file-id = 9552190

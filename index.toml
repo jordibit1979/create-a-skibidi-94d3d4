@@ -108,8 +108,8 @@ hash = "037dd494f300f5a5e13a641d50d08c609ab461b77051698a2cfa698efb16a0d0"
 metafile = true
 
 [[files]]
-file = "mods/bclib-21-0-29.pw.toml"
-hash = "0866518786efcbaa993d69db8ac6aed77ee590295600bd7151c1b72510e9e7e6"
+file = "mods/bclib-21-0-30.pw.toml"
+hash = "a2c5931ceba5c9cf9abb9e74b74feafed29ce70ebc877a2ff1267da4941555ff"
 metafile = true
 
 [[files]]

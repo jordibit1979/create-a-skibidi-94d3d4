@@ -1,12 +1,12 @@
 name = "Create A Skibidi"
 author = ""
-version = "1.0.0"
+version = "1.0.1"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "824f4b43a0ab08049021dfd392cc360aac832d2be02a1d50dec490126eb4b9f7"
+hash = "d9aad52e566aa35bdcfaed220d021a07aab0402f371d41a752c365d48f3465f9"
 
 [versions]
 minecraft = "1.21.1"
